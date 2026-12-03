@@ -1,0 +1,37 @@
+TITULO: Divisores de voltaje y de corriente
+EXPLICACION: Un divisor de voltaje reparte el voltaje de la fuente entre resistores en serie. Un divisor de corriente reparte la corriente entre ramas en paralelo.
+FORMULAS: Vk = Vs · Rk / (R1 + R2 + …) | I1 = I · R2 / (R1 + R2)  (dos ramas)
+EJEMPLO: Vs = 12 V, R1 = R2 → cada una recibe 6 V.
+
+---
+TIPO: num
+PREGUNTA: Vs = 12 V, R1 = 2 kΩ y R2 = 4 kΩ en serie. ¿Cuál es el voltaje en R2?
+RESPUESTA: 8
+UNIDAD: V
+PISTA: Vout = Vs · R2 / (R1+R2).
+PROCEDIMIENTO: V = 12 × 4 / 6 = 8 V.
+IMAGEN: img/n4_e1.jpg
+
+---
+TIPO: num
+PREGUNTA: Vs = 10 V, R1 = 3 kΩ y R2 = 2 kΩ en serie. ¿Cuál es el voltaje en R1?
+RESPUESTA: 6
+UNIDAD: V
+PISTA: Vk = Vs · Rk / Rtotal.
+PROCEDIMIENTO: V1 = 10 × 3 / 5 = 6 V.
+
+---
+TIPO: num
+PREGUNTA: Entran 9 A a dos ramas en paralelo: R1 = 3 Ω y R2 = 6 Ω. ¿Cuánta corriente pasa por R1?
+RESPUESTA: 6
+UNIDAD: A
+PISTA: I1 = I · R2 / (R1+R2).
+PROCEDIMIENTO: I1 = 9 × 6 / 9 = 6 A.
+
+---
+TIPO: mc
+PREGUNTA: En un divisor de corriente, ¿por qué rama circula más corriente?
+OPCIONES: Por la de menor resistencia | Por la de mayor resistencia | Por igual en todas | Depende del voltaje
+RESPUESTA: 1
+PISTA: La corriente prefiere el camino más fácil.
+PROCEDIMIENTO: El voltaje es el mismo en las ramas, entonces I = V/R es mayor donde R es menor.

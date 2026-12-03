@@ -1,0 +1,36 @@
+TITULO: Voltaje, corriente y resistencia
+EXPLICACION: El voltaje (V) es la energía por unidad de carga que impulsa los electrones; la corriente (I) es la cantidad de carga que pasa por segundo; la resistencia (R) es la oposición al paso de corriente. Se miden en volts, amperes y ohms.
+FORMULAS: I = Q / t  (A = C/s) | V = W / Q  (V = J/C) | R en Ω
+EJEMPLO: Por un cable pasan 20 C en 5 s. I = Q/t = 20/5 = 4 A.
+
+---
+TIPO: mc
+PREGUNTA: ¿Cuál es la unidad de la corriente eléctrica?
+OPCIONES: Volt | Ampere | Ohm | Watt
+RESPUESTA: 2
+PISTA: Es carga (coulombs) por segundo.
+PROCEDIMIENTO: I = Q/t se mide en C/s, que se llama ampere (A).
+
+---
+TIPO: num
+PREGUNTA: Pasan 12 C de carga por un conductor en 4 s. ¿Cuál es la corriente?
+RESPUESTA: 3
+UNIDAD: A
+PISTA: Usa I = Q / t.
+PROCEDIMIENTO: I = 12 C / 4 s = 3 A.
+
+---
+TIPO: mc
+PREGUNTA: ¿Cómo se conecta un voltímetro para medir la caída de voltaje en un resistor?
+OPCIONES: En paralelo con el resistor | En serie con el resistor | En serie con la fuente | No se conecta
+RESPUESTA: 1
+PISTA: El voltaje se mide entre dos puntos.
+PROCEDIMIENTO: El voltímetro mide diferencia de potencial, por eso va en paralelo con el elemento.
+
+---
+TIPO: num
+PREGUNTA: Una corriente de 0.5 A fluye durante 20 s. ¿Cuánta carga pasó?
+RESPUESTA: 10
+UNIDAD: C
+PISTA: Despeja Q de I = Q / t.
+PROCEDIMIENTO: Q = I·t = 0.5 × 20 = 10 C.

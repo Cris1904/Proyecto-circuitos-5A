@@ -1,0 +1,38 @@
+TITULO: Leyes de Kirchhoff
+EXPLICACION: Ley de corrientes (LCK): la suma de corrientes que entran a un nodo es igual a la suma de las que salen. Ley de voltajes (LVK): la suma algebraica de voltajes en una malla cerrada es cero.
+FORMULAS: LCK: Σ I entran = Σ I salen | LVK: Σ V = 0 en una malla
+EJEMPLO: A un nodo entran 4 A y 2 A y sale 1 A por una rama; por la otra sale 5 A.
+
+---
+TIPO: num
+PREGUNTA: A un nodo entran 5 A y 3 A. Salen 2 A por una rama y I por otra. ¿Cuánto vale I?
+RESPUESTA: 6
+UNIDAD: A
+PISTA: Entradas = salidas.
+PROCEDIMIENTO: 5 + 3 = 2 + I → I = 6 A.
+IMAGEN: img/n5_e1.jpg
+
+---
+TIPO: num
+PREGUNTA: Una fuente de 12 V alimenta un circuito en serie. Dos resistores caen 3 V y 4 V. ¿Cuánto cae en el tercero?
+RESPUESTA: 5
+UNIDAD: V
+PISTA: La suma de caídas iguala a la fuente.
+PROCEDIMIENTO: 12 − 3 − 4 = 5 V.
+
+---
+TIPO: mc
+PREGUNTA: La ley de corrientes de Kirchhoff establece que en un nodo…
+OPCIONES: La suma de corrientes es cero | La suma de voltajes es cero | V = I·R | La potencia se conserva solo en serie
+RESPUESTA: 1
+PISTA: Las cargas no se acumulan en un nodo.
+PROCEDIMIENTO: LCK: la suma algebraica de las corrientes en un nodo es cero.
+
+---
+TIPO: num
+PREGUNTA: Una fuente de 24 V alimenta tres resistores en serie de 2, 4 y 6 Ω. ¿Qué corriente circula?
+RESPUESTA: 2
+UNIDAD: A
+PISTA: I = V / Rtotal.
+PROCEDIMIENTO: Rtotal = 12 Ω → I = 24/12 = 2 A.
+IMAGEN: img/n5_e4.jpg

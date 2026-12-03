@@ -1,0 +1,39 @@
+TITULO: Circuitos en serie y en paralelo
+EXPLICACION: En serie los elementos comparten la misma corriente y las resistencias se suman. En paralelo comparten el mismo voltaje y se suman los inversos de las resistencias.
+FORMULAS: Serie: Req = R1 + R2 + … | Paralelo: 1/Req = 1/R1 + 1/R2 + … | Dos en paralelo: Req = R1·R2 / (R1+R2)
+EJEMPLO: R1 = 6 Ω y R2 = 3 Ω en paralelo: Req = (6·3)/(6+3) = 2 Ω.
+EJEMPLO_IMAGEN: img/n3_ejemplo.jpg
+
+---
+TIPO: num
+PREGUNTA: Tres resistores de 10, 20 y 30 Ω están en serie. ¿Cuál es la resistencia equivalente?
+RESPUESTA: 60
+UNIDAD: Ω
+PISTA: En serie se suman.
+PROCEDIMIENTO: Req = 10 + 20 + 30 = 60 Ω.
+IMAGEN: img/n3_e1.jpg
+
+---
+TIPO: num
+PREGUNTA: Dos resistores de 6 Ω y 3 Ω están en paralelo. ¿Cuál es la resistencia equivalente?
+RESPUESTA: 2
+UNIDAD: Ω
+PISTA: Req = R1·R2 / (R1+R2).
+PROCEDIMIENTO: Req = 18 / 9 = 2 Ω.
+
+---
+TIPO: mc
+PREGUNTA: En un circuito en serie, ¿qué magnitud es igual en todos los elementos?
+OPCIONES: La corriente | El voltaje | La potencia | La resistencia
+RESPUESTA: 1
+PISTA: Solo hay un camino para las cargas.
+PROCEDIMIENTO: Al haber un único camino, la misma corriente pasa por todos los elementos.
+
+---
+TIPO: num
+PREGUNTA: Tres resistores de 12 Ω en paralelo. ¿Cuál es la resistencia equivalente?
+RESPUESTA: 4
+UNIDAD: Ω
+PISTA: n resistores iguales: Req = R / n.
+PROCEDIMIENTO: Req = 12 / 3 = 4 Ω.
+IMAGEN: img/n3_e4.jpg

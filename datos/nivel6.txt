@@ -1,0 +1,37 @@
+TITULO: Introducción a nodos y mallas
+EXPLICACION: El análisis de nodos aplica la LCK para obtener los voltajes en los nodos. El análisis de mallas aplica la LVK para obtener las corrientes de malla.
+FORMULAS: Nodos: Σ I = 0 en cada nodo (incógnitas: voltajes) | Mallas: Σ V = 0 en cada malla (incógnitas: corrientes)
+EJEMPLO: Malla con 10 V y 5 Ω en total: I = 10/5 = 2 A.
+
+---
+TIPO: mc
+PREGUNTA: El análisis de mallas se basa principalmente en la ley de…
+OPCIONES: Voltajes de Kirchhoff | Corrientes de Kirchhoff | Joule | Coulomb
+RESPUESTA: 1
+PISTA: En mallas recorremos lazos cerrados.
+PROCEDIMIENTO: Mallas usa la LVK.
+
+---
+TIPO: mc
+PREGUNTA: El análisis de nodos se basa principalmente en la ley de…
+OPCIONES: Voltajes de Kirchhoff | Corrientes de Kirchhoff | Faraday | Lenz
+RESPUESTA: 2
+PISTA: En un nodo se juntan varias ramas.
+PROCEDIMIENTO: Nodos usa la LCK.
+
+---
+TIPO: num
+PREGUNTA: Una malla tiene una fuente de 10 V, otra de 5 V en oposición, y resistores de 2 Ω y 3 Ω en serie. ¿Qué corriente circula?
+RESPUESTA: 1
+UNIDAD: A
+PISTA: I = (10 − 5) / (2 + 3).
+PROCEDIMIENTO: I = 5 / 5 = 1 A.
+
+---
+TIPO: num
+PREGUNTA: Una fuente de 10 V se conecta con 5 Ω a un nodo A, y del nodo A a tierra hay otro resistor de 5 Ω. ¿Cuál es el voltaje del nodo A?
+RESPUESTA: 5
+UNIDAD: V
+PISTA: Es un divisor de voltaje.
+PROCEDIMIENTO: Va = 10 × 5/(5+5) = 5 V.
+IMAGEN: img/n6_e4.jpg
