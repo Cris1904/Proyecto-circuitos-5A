@@ -2,9 +2,9 @@
    >>> EDITAR 1: DATOS DEL EQUIPO (se muestran en el inicio)
    ========================================================== */
 const EQUIPO = {
-  materia: "Nombre de la materia",
-  profesor: "Nombre del profesor",
-  integrantes: ["Integrante 1","Integrante 2","Integrante 3","Integrante 4","Integrante 5","Integrante 6"]
+  materia: "Circuitos Electricos",
+  profesor: "Luis Alejandro Flores Oropeza",
+  integrantes: ["Ulises Raygoza Castañeda","Cristian de Jesús Vázquez Delgado","José Eduardo Valadez Pedroza"]
 };
 
 /* ==========================================================
