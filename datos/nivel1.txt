@@ -1,36 +1,41 @@
 TITULO: Voltaje, corriente y resistencia
-EXPLICACION: El voltaje (V) es la energía por unidad de carga que impulsa los electrones; la corriente (I) es la cantidad de carga que pasa por segundo; la resistencia (R) es la oposición al paso de corriente. Se miden en volts, amperes y ohms.
-FORMULAS: I = Q / t  (A = C/s) | V = W / Q  (V = J/C) | R en Ω
-EJEMPLO: Por un cable pasan 20 C en 5 s. I = Q/t = 20/5 = 4 A.
-
----
-TIPO: mc
-PREGUNTA: ¿Cuál es la unidad de la corriente eléctrica?
-OPCIONES: Volt | Ampere | Ohm | Watt
-RESPUESTA: 2
-PISTA: Es carga (coulombs) por segundo.
-PROCEDIMIENTO: I = Q/t se mide en C/s, que se llama ampere (A).
+EXPLICACION: La corriente (I) es el flujo de carga y se mide en amperes (A). El voltaje (V) es la energía por carga que impulsa ese flujo y se mide en volts (V). La resistencia (R) es la oposición al paso de la corriente y se mide en ohms (Ω). La conductancia G = 1/R se mide en siemens (S). Al resolver, primero se anotan los datos, se elige la fórmula, se sustituye y se escribe el resultado con sus unidades.
+FORMULAS: V = R · I | I = V / R | R = V / I | G = 1 / R  (siemens, S)
+EJEMPLO: Datos: V = 20 V e I = 35 mA = 0.035 A. Fórmula: R = V / I. Sustitución: R = 20 / 0.035 = 571.43 Ω.
+EJEMPLO_IMAGEN: img/n1_ejemplo.jpg
 
 ---
 TIPO: num
-PREGUNTA: Pasan 12 C de carga por un conductor en 4 s. ¿Cuál es la corriente?
-RESPUESTA: 3
+PREGUNTA: La fuente de 9 V alimenta un resistor de 12 Ω. ¿Qué corriente circula por el resistor?
+RESPUESTA: 0.75
 UNIDAD: A
-PISTA: Usa I = Q / t.
-PROCEDIMIENTO: I = 12 C / 4 s = 3 A.
-
----
-TIPO: mc
-PREGUNTA: ¿Cómo se conecta un voltímetro para medir la caída de voltaje en un resistor?
-OPCIONES: En paralelo con el resistor | En serie con el resistor | En serie con la fuente | No se conecta
-RESPUESTA: 1
-PISTA: El voltaje se mide entre dos puntos.
-PROCEDIMIENTO: El voltímetro mide diferencia de potencial, por eso va en paralelo con el elemento.
+PISTA: Usa la ley de Ohm despejando la corriente: I = V / R.
+PROCEDIMIENTO: Datos: V = 9 V, R = 12 Ω. I = V / R = 9 / 12 = 0.75 A (750 mA).
+IMAGEN: img/n1_e1.jpg
 
 ---
 TIPO: num
-PREGUNTA: Una corriente de 0.5 A fluye durante 20 s. ¿Cuánta carga pasó?
-RESPUESTA: 10
-UNIDAD: C
-PISTA: Despeja Q de I = Q / t.
-PROCEDIMIENTO: Q = I·t = 0.5 × 20 = 10 C.
+PREGUNTA: Una fuente de corriente de 2 A alimenta un resistor de 12 Ω. ¿Cuál es el voltaje en el resistor?
+RESPUESTA: 24
+UNIDAD: V
+PISTA: Ahora conoces la corriente y la resistencia: V = R · I.
+PROCEDIMIENTO: Datos: I = 2 A, R = 12 Ω. V = R · I = 12 × 2 = 24 V.
+IMAGEN: img/n1_e2.jpg
+
+---
+TIPO: num
+PREGUNTA: Una fuente de corriente de 6 A atraviesa en serie un resistor de 5 Ω y un elemento de 0.25 S. ¿Qué voltaje hay en el elemento de 0.25 S?
+RESPUESTA: 24
+UNIDAD: V
+PISTA: Convierte la conductancia a resistencia con R = 1 / G y recuerda que en serie la corriente es la misma.
+PROCEDIMIENTO: R = 1 / 0.25 = 4 Ω. La corriente es 6 A en todo el circuito, entonces V = R · I = 4 × 6 = 24 V. (En el resistor de 5 Ω serían 30 V.)
+IMAGEN: img/n1_e3.jpg
+
+---
+TIPO: mc
+PREGUNTA: En la figura (a) una serie de lámparas está en serie y en la (b) en paralelo. ¿Cuál es una buena razón por la que hoy se fabrican como en (b)?
+OPCIONES: Si una lámpara se funde, las demás siguen encendidas | Cada lámpara recibe menos voltaje | La corriente total es menor | No necesita fuente de alimentación
+RESPUESTA: 1
+PISTA: ¿Qué pasa con la corriente si se abre una lámpara que está en serie con las demás?
+PROCEDIMIENTO: En serie hay un solo camino: si una lámpara se funde se abre el circuito y todas se apagan. En paralelo cada rama es independiente y todas reciben el mismo voltaje de la fuente, por lo que las demás siguen encendidas.
+IMAGEN: img/n1_e4.jpg
