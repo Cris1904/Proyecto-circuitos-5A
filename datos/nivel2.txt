@@ -1,38 +1,41 @@
 TITULO: Ley de Ohm y potencia
-EXPLICACION: La ley de Ohm relaciona voltaje, corriente y resistencia. La potencia eléctrica es la rapidez con que se transforma la energía y se mide en watts.
-FORMULAS: V = I · R | P = V · I | P = I² · R = V² / R
-EJEMPLO: V = 10 V y R = 5 Ω → I = V/R = 2 A; P = V·I = 20 W.
+EXPLICACION: La ley de Ohm relaciona voltaje, corriente y resistencia. La potencia es la rapidez con que se transforma la energía y se mide en watts (W). Un resistor siempre absorbe potencia y la corriente entra por su terminal positiva. Se puede calcular con tres formas equivalentes según los datos que tengas.
+FORMULAS: V = R · I | P = V · I | P = V² / R | P = I² · R
+EJEMPLO: Datos: E = 0.5 V y R = 4700 Ω. I = V / R = 0.5 / 4700 = 0.000106 A = 106 µA. P = V² / R = 0.5² / 4700 = 53.2 µW.
 EJEMPLO_IMAGEN: img/n2_ejemplo.jpg
 
 ---
 TIPO: num
-PREGUNTA: Un resistor de 4 Ω está conectado a 12 V. ¿Qué corriente circula?
-RESPUESTA: 3
-UNIDAD: A
-PISTA: I = V / R.
-PROCEDIMIENTO: I = 12 / 4 = 3 A.
+PREGUNTA: Una fuente de 12 V alimenta en serie un resistor de 2 Ω y un elemento de 0.5 S. ¿Qué potencia se disipa en el resistor de 2 Ω?
+RESPUESTA: 18
+UNIDAD: W
+PISTA: Convierte 0.5 S a ohms, suma las resistencias en serie para hallar la corriente y luego usa P = I² · R.
+PROCEDIMIENTO: R = 1 / 0.5 = 2 Ω. Rt = 2 + 2 = 4 Ω. I = V / Rt = 12 / 4 = 3 A. P = I² · R = 3² × 2 = 18 W.
 IMAGEN: img/n2_e1.jpg
 
 ---
 TIPO: num
-PREGUNTA: Por un resistor de 10 Ω circulan 2 A. ¿Cuál es el voltaje en sus terminales?
-RESPUESTA: 20
-UNIDAD: V
-PISTA: V = I · R.
-PROCEDIMIENTO: V = 2 × 10 = 20 V.
+PREGUNTA: Por el resistor Rx circula una corriente de 2 mA y absorbe 20 mW. ¿Cuánto vale Rx?
+RESPUESTA: 5
+UNIDAD: kΩ
+PISTA: Despeja R de P = I² · R y convierte los mA a A.
+PROCEDIMIENTO: Datos: I = 2 mA = 0.002 A, P = 20 mW = 0.02 W. R = P / I² = 0.02 / (0.002)² = 5000 Ω = 5 kΩ.
+IMAGEN: img/n2_e2.jpg
 
 ---
 TIPO: num
-PREGUNTA: Un aparato conectado a 120 V consume 0.5 A. ¿Qué potencia usa?
-RESPUESTA: 60
+PREGUNTA: Dos pilas de 1.5 V conectadas en serie alimentan una lámpara de 1 Ω. ¿Qué potencia disipa la lámpara?
+RESPUESTA: 9
 UNIDAD: W
-PISTA: P = V · I.
-PROCEDIMIENTO: P = 120 × 0.5 = 60 W.
+PISTA: En serie los voltajes de las pilas se suman. Después usa P = V² / R.
+PROCEDIMIENTO: V = 1.5 + 1.5 = 3 V. P = V² / R = 3² / 1 = 9 W.
+IMAGEN: img/n2_e3.jpg
 
 ---
 TIPO: mc
-PREGUNTA: Un resistor de 100 Ω se conecta a 10 V. ¿Qué potencia disipa?
-OPCIONES: 0.1 W | 1 W | 10 W | 100 W
+PREGUNTA: Un automóvil tiene dos faros en paralelo conectados a una batería de 12 V y cada uno consume 3 A. ¿Qué potencia entrega la batería?
+OPCIONES: 36 W | 72 W | 6 W | 144 W
 RESPUESTA: 2
-PISTA: Usa P = V² / R.
-PROCEDIMIENTO: P = 10² / 100 = 1 W.
+PISTA: En paralelo las corrientes de las ramas se suman.
+PROCEDIMIENTO: I total = 3 + 3 = 6 A. P = V · I = 12 × 6 = 72 W.
+IMAGEN: img/n2_e4.jpg
