@@ -1,6 +1,6 @@
 TITULO: Voltaje, corriente y resistencia
-EXPLICACION: La corriente (I) es el flujo de carga y se mide en amperes (A). El voltaje (V) es la energía por carga que impulsa ese flujo y se mide en volts (V). La resistencia (R) es la oposición al paso de la corriente y se mide en ohms (Ω). La conductancia G = 1/R se mide en siemens (S). Al resolver, primero se anotan los datos, se elige la fórmula, se sustituye y se escribe el resultado con sus unidades.
-FORMULAS: V = R · I | I = V / R | R = V / I | G = 1 / R  (siemens, S)
+EXPLICACION: La corriente (I) es el flujo de carga y se mide en amperes (A). El voltaje (V) es la energía por carga que impulsa ese flujo y se mide en volts (V). La resistencia (R) es la oposición al paso de la corriente y se mide en ohms (Ω). Al resolver, primero se anotan los datos, se elige la fórmula, se sustituye y se escribe el resultado con sus unidades.
+FORMULAS: V = R · I | I = V / R | R = V / I
 EJEMPLO: Datos: V = 20 V e I = 35 mA = 0.035 A. Fórmula: R = V / I. Sustitución: R = 20 / 0.035 = 571.43 Ω.
 EJEMPLO_IMAGEN: img/n1_ejemplo.jpg
 
@@ -24,18 +24,18 @@ IMAGEN: img/n1_e2.jpg
 
 ---
 TIPO: num
-PREGUNTA: Una fuente de corriente de 6 A atraviesa en serie un resistor de 5 Ω y un elemento de 0.25 S. ¿Qué voltaje hay en el elemento de 0.25 S?
+PREGUNTA: Una fuente de corriente de 6 A atraviesa en serie un resistor de 5 Ω y un resistor de 4 Ω. ¿Qué voltaje hay en el resistor de 4 Ω?
 RESPUESTA: 24
 UNIDAD: V
-PISTA: Convierte la conductancia a resistencia con R = 1 / G y recuerda que en serie la corriente es la misma.
-PROCEDIMIENTO: R = 1 / 0.25 = 4 Ω. La corriente es 6 A en todo el circuito, entonces V = R · I = 4 × 6 = 24 V. (En el resistor de 5 Ω serían 30 V.)
+PISTA: En un circuito en serie la corriente es la misma en todos los elementos. Usa la ley de Ohm: V = R · I.
+PROCEDIMIENTO: Datos: I = 6 A, R = 4 Ω. En serie la corriente es 6 A en todo el circuito, entonces V = R · I = 4 × 6 = 24 V. (En el resistor de 5 Ω serían 30 V.)
 IMAGEN: img/n1_e3.jpg
 
 ---
 TIPO: mc
-PREGUNTA: En la figura (a) una serie de lámparas está en serie y en la (b) en paralelo. ¿Cuál es una buena razón por la que hoy se fabrican como en (b)?
+PREGUNTA: En la figura (a) se muestra una serie de lámparas conectadas en serie y en la (b) en paralelo. ¿Cuál seria una buena razón por la que se fabrican como en la figura (b)?
 OPCIONES: Si una lámpara se funde, las demás siguen encendidas | Cada lámpara recibe menos voltaje | La corriente total es menor | No necesita fuente de alimentación
 RESPUESTA: 1
-PISTA: ¿Qué pasa con la corriente si se abre una lámpara que está en serie con las demás?
+PISTA: ¿Qué pasa con la corriente si se retira una lámpara que está en serie con las demás?
 PROCEDIMIENTO: En serie hay un solo camino: si una lámpara se funde se abre el circuito y todas se apagan. En paralelo cada rama es independiente y todas reciben el mismo voltaje de la fuente, por lo que las demás siguen encendidas.
 IMAGEN: img/n1_e4.jpg
