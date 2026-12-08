@@ -14,7 +14,7 @@ IMAGEN: img/n5_e1.jpg
 
 ---
 TIPO: num
-PREGUNTA: Calcula la corriente de malla I en sentido horario y la caída de voltaje en la resistencia V_1.
+PREGUNTA: Calcula la caída de voltaje en la resistencia V_1.
 RESPUESTA: 4
 UNIDAD: V
 PISTA: Suma de voltajes igual a 0.
@@ -23,19 +23,19 @@ IMAGEN: img/n5_e2.jpg
 
 ---
 TIPO: num
-PREGUNTA: Encuentra el voltaje nodal V_A y la corriente I_1 (por R_1), I_2 (por R_2) e I_3 (por R_3).
+PREGUNTA: Encuentra la corriente I_1 (por R_1).
 RESPUESTA: 5    
 UNIDAD: A
 PISTA: Combinacion de lo anterior 
-PROCEDIMIENTO: 90-3V_A=6V_A⟹9V_A=90⟹V_A=10" V" -> I_1=(30-10)/4=5" A" 
+PROCEDIMIENTO: 90-3V_A=6V_A⟹9V_A=90⟹V_A=10V -> I_1=(30-10)/4=5A
 IMAGEN: img/n5_e3.jpg
 
 
 ---
 TIPO: num
-PREGUNTA: Determina el valor de la corriente i_x y el voltaje v_o.
+PREGUNTA: Determina el valor del voltaje v_o.
 RESPUESTA: 12
 UNIDAD: V
 PISTA: Combinacion de lo anterior con fuente dependiente
-PROCEDIMIENTO: 16-4i_x=12i_x⟹16i_x=16⟹i_x=1" A" -> v_o=12(1" A" )=12" V" 
+PROCEDIMIENTO: 16-4i_x=12i_x⟹16i_x=16⟹i_x=1A -> v_o=12(1A)=12V 
 IMAGEN: img/n5_e4.jpg
