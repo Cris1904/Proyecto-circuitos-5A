@@ -6,11 +6,11 @@ EJEMPLO_IMAGEN: img/n2_ejemplo.jpg
 
 ---
 TIPO: num
-PREGUNTA: Una fuente de 12 V alimenta en serie un resistor de 2 Ω y un elemento de 0.5 S. ¿Qué potencia se disipa en el resistor de 2 Ω?
+PREGUNTA: Una fuente de 12 V alimenta en serie dos resistores de 2 Ω, R1 y R2. ¿Qué potencia se disipa en R1?
 RESPUESTA: 18
 UNIDAD: W
-PISTA: Convierte 0.5 S a ohms, suma las resistencias en serie para hallar la corriente y luego usa P = I² · R.
-PROCEDIMIENTO: R = 1 / 0.5 = 2 Ω. Rt = 2 + 2 = 4 Ω. I = V / Rt = 12 / 4 = 3 A. P = I² · R = 3² × 2 = 18 W.
+PISTA: Suma las resistencias en serie para hallar la corriente del circuito y luego usa P = I² · R.
+PROCEDIMIENTO: Datos: V = 12 V, R1 = R2 = 2 Ω. Rt = 2 + 2 = 4 Ω. I = V / Rt = 12 / 4 = 3 A. P = I² · R1 = 3² × 2 = 18 W.
 IMAGEN: img/n2_e1.jpg
 
 ---
