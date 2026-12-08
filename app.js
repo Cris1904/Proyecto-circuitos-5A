@@ -101,6 +101,12 @@ function entrar() {
   home();
 }
 
+function irLogin() {
+  quiz = null;
+  usuario.nombre = "";
+  home();
+}
+
 function teoria(i) {
   const n = NIVELES[i];
   pintar(`<div class="card">
