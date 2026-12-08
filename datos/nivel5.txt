@@ -5,34 +5,37 @@ EJEMPLO: A un nodo entran 4 A y 2 A y sale 1 A por una rama; por la otra sale 5 
 
 ---
 TIPO: num
-PREGUNTA: A un nodo entran 5 A y 3 A. Salen 2 A por una rama y I por otra. ¿Cuánto vale I?
-RESPUESTA: 6
+PREGUNTA: Determina el valor y el sentido real de la corriente I_x.
+RESPUESTA: -1
 UNIDAD: A
 PISTA: Entradas = salidas.
-PROCEDIMIENTO: 5 + 3 = 2 + I → I = 6 A.
+PROCEDIMIENTO: 4A = 2A + 3A + Ix -> Ix = -1A
 IMAGEN: img/n5_e1.jpg
 
 ---
 TIPO: num
-PREGUNTA: Una fuente de 12 V alimenta un circuito en serie. Dos resistores caen 3 V y 4 V. ¿Cuánto cae en el tercero?
-RESPUESTA: 5
+PREGUNTA: Calcula la corriente de malla I en sentido horario y la caída de voltaje en la resistencia V_1.
+RESPUESTA: 4
 UNIDAD: V
-PISTA: La suma de caídas iguala a la fuente.
-PROCEDIMIENTO: 12 − 3 − 4 = 5 V.
-
----
-TIPO: mc
-PREGUNTA: La ley de corrientes de Kirchhoff establece que en un nodo…
-OPCIONES: La suma de corrientes es cero | La suma de voltajes es cero | V = I·R | La potencia se conserva solo en serie
-RESPUESTA: 1
-PISTA: Las cargas no se acumulan en un nodo.
-PROCEDIMIENTO: LCK: la suma algebraica de las corrientes en un nodo es cero.
+PISTA: Suma de voltajes igual a 0.
+PROCEDIMIENTO: -24V + 2I + 4I + 8V + 2I = 0 -> V_1 = 4V
+IMAGEN: img/n5_e2.jpg
 
 ---
 TIPO: num
-PREGUNTA: Una fuente de 24 V alimenta tres resistores en serie de 2, 4 y 6 Ω. ¿Qué corriente circula?
-RESPUESTA: 2
+PREGUNTA: Encuentra el voltaje nodal V_A y la corriente I_1 (por R_1), I_2 (por R_2) e I_3 (por R_3).
+RESPUESTA: 5    
 UNIDAD: A
-PISTA: I = V / Rtotal.
-PROCEDIMIENTO: Rtotal = 12 Ω → I = 24/12 = 2 A.
+PISTA: Combinacion de lo anterior 
+PROCEDIMIENTO: 90-3V_A=6V_A⟹9V_A=90⟹V_A=10" V" -> I_1=(30-10)/4=5" A" 
+IMAGEN: img/n5_e3.jpg
+
+
+---
+TIPO: num
+PREGUNTA: Determina el valor de la corriente i_x y el voltaje v_o.
+RESPUESTA: 12
+UNIDAD: V
+PISTA: Combinacion de lo anterior con fuente dependiente
+PROCEDIMIENTO: 16-4i_x=12i_x⟹16i_x=16⟹i_x=1" A" -> v_o=12(1" A" )=12" V" 
 IMAGEN: img/n5_e4.jpg
