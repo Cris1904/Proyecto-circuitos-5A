@@ -1,5 +1,5 @@
 TITULO: Voltaje, corriente y resistencia
-EXPLICACION: La corriente (I) es el flujo de carga y se mide en amperes (A). El voltaje (V) es la energía por carga que impulsa ese flujo y se mide en volts (V). La resistencia (R) es la oposición al paso de la corriente y se mide en ohms (Ω). Al resolver, primero se anotan los datos, se elige la fórmula, se sustituye y se escribe el resultado con sus unidades.
+EXPLICACION: La corriente (I) es el movimiento de cargas electricas y se mide en amperes (A). El voltaje (V) es la fuerza que impulsa ese movimiento y se mide en volts (V). La resistencia (R) es la oposición al paso de la corriente y se mide en ohms (Ω). Al resolver, primero se colocan signos de polaridad (+ -) a los componentes del circuito que no los tengan, siguiendo el sentido de la corriente que este definida o que nosotros asignemos (Nota: si la corriente va de - a + por el componente, está entregando energía; si va de + a -, está absorbiendo), luego se anotan los datos, se elige la fórmula, se sustituye y se escribe el resultado con sus unidades.
 FORMULAS: V = R · I | I = V / R | R = V / I
 EJEMPLO: Datos: V = 20 V e I = 35 mA = 0.035 A. Fórmula: R = V / I. Sustitución: R = 20 / 0.035 = 571.43 Ω.
 EJEMPLO_IMAGEN: img/n1_ejemplo.jpg
@@ -33,7 +33,7 @@ IMAGEN: img/n1_e3.jpg
 
 ---
 TIPO: mc
-PREGUNTA: En la figura (a) se muestra una serie de lámparas conectadas en serie y en la (b) en paralelo. ¿Cuál seria una buena razón por la que se fabrican como en la figura (b)?
+PREGUNTA: En la figura (a) se muestran unas lámparas conectadas en serie y en la (b) conectadas en paralelo. ¿Cuál seria una buena razón por la que se fabrican como en la figura (b)?
 OPCIONES: Si una lámpara se funde, las demás siguen encendidas | Cada lámpara recibe menos voltaje | La corriente total es menor | No necesita fuente de alimentación
 RESPUESTA: 1
 PISTA: ¿Qué pasa con la corriente si se retira una lámpara que está en serie con las demás?
