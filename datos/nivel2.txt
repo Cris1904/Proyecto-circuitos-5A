@@ -1,5 +1,5 @@
 TITULO: Ley de Ohm y potencia
-EXPLICACION: La ley de Ohm relaciona voltaje, corriente y resistencia. La potencia es la rapidez con que se transforma la energía y se mide en watts (W). Un resistor siempre absorbe potencia y la corriente entra por su terminal positiva. Se puede calcular con tres formas equivalentes según los datos que tengas.
+EXPLICACION: La ley de Ohm relaciona voltaje, corriente y resistencia (si necesitas repasarlo ve al nivel 1). La potencia es la rapidez con que se transforma la energía y se mide en watts (W). Un resistor siempre absorbe potencia y la corriente entra por su terminal positiva. Se puede calcular con tres formas equivalentes según los datos que tengas.
 FORMULAS: V = R · I | P = V · I | P = V² / R | P = I² · R
 EJEMPLO: Datos: E = 0.5 V y R = 4700 Ω. I = V / R = 0.5 / 4700 = 0.000106 A = 106 µA. P = V² / R = 0.5² / 4700 = 53.2 µW.
 EJEMPLO_IMAGEN: img/n2_ejemplo.jpg
